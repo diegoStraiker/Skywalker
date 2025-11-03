@@ -1,0 +1,8 @@
+APP_NAME=MyApp
+NODE_ENV=development
+DATABASE_URL=mysql://user:password@localhost:3306/dbname
+API_KEY=your_api_key_here
+PORT=3000
+DEBUG=true
+COMET_API_KEY: sk-eng-88sjKDJFO89skajth1sT3st._Z8d
+ANTHROPIC_API_KEY: ant-eng-UUkasoth1sT3st.kasi_43lkjKK
